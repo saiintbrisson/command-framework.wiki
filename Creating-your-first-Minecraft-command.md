@@ -12,21 +12,32 @@ You can create multiple commands per class.
 
 > Creating a simple command
 ```java
-@Command(name = "command", aliases = {"nice"}, target = CommandTarget.CONSOLE)
-public void handleCommand(Context<ConsoleCommandSender> context, 
-                            Player target, 
-                            @Optional(def = {"Hello,", "World!"}) String[] message) {
+public class Command {
 
-    target.sendMessage("Console sent you: %s", String.join(" ", message));
-}
+    @Command(name = "command", aliases = {"nice"}, target = CommandTarget.CONSOLE)
+    public void handleCommand(Context<ConsoleCommandSender> context, 
+                                Player target, 
+                                @Optional(def = {"Hello,", "World!"}) String[] message) {
+    
+        target.sendMessage("Console sent you: %s", String.join(" ", message));
+    }
+    
+    @Command(name = "command.child")
+    public void handleCommandChild(Context<ConsoleCommandSender> context) {
+        // ...
+    }
 
-@Command(name = "command.child")
-public void handleCommandChild(Context<ConsoleCommandSender> context) {
-    // ...
 }
 ```
 
 The command above can only be ran by the console (`target = CommandTarget.CONSOLE`), the message parameter is optional (`@Optional(def = {"Hello,", "World!"}) String[] message`), so you can run it with: `/command SaiintBrisson` or `/command SaiintBrisson hey friend, how are you?`. Optionals without a default value will be null.
+
+> Registering your command class
+```java
+BukkitFrame frame = new BukkitFrame(plugin);
+
+frame.registerCommands(new Command());
+```
 
 ### Via `CommandFrame#registerCommand` method
 
