@@ -1,1 +1,0 @@
-The two main classes introduced by this framework are: [CommandFrame](https://github.com/SaiintBrisson/command-framework/blob/master/shared/src/main/java/me/saiintbrisson/minecraft/command/CommandFrame.java) and [Command](https://github.com/SaiintBrisson/command-framework/blob/master/shared/src/main/java/me/saiintbrisson/minecraft/command/annotation/Command.java).
