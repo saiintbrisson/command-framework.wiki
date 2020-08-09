@@ -29,11 +29,15 @@ repositories {
 
 ## Bukkit
 
+### Gradle
+
 ```groovy
 dependencies {
     implementation 'com.github.SaiintBrisson.command-framework:bukkit:-SNAPSHOT'
 }
 ```
+
+### Maven
 
 ```xml
 <dependencies>
@@ -47,11 +51,15 @@ dependencies {
 
 ## BungeeCord
 
+### Gradle
+
 ```groovy
 dependencies {
     implementation 'com.github.SaiintBrisson.command-framework:bungee:-SNAPSHOT'
 }
 ```
+
+### Maven
 
 ```xml
 <dependencies>
@@ -65,11 +73,15 @@ dependencies {
 
 ## Shared
 
+### Gradle
+
 ```groovy
 dependencies {
     implementation 'com.github.SaiintBrisson.command-framework:shared:-SNAPSHOT'
 }
 ```
+
+### Maven
 
 ```xml
 <dependencies>
