@@ -13,3 +13,5 @@ Information tree:
 * * [Bukkit](https://github.com/SaiintBrisson/command-framework/wiki/Setting-up-the-environment#bukkit)
 * * [BungeeCord](https://github.com/SaiintBrisson/command-framework/wiki/Setting-up-the-environment#bungeecord)
 * * [Shared (bare-metal API)](https://github.com/SaiintBrisson/command-framework/wiki/Setting-up-the-environment#shared)
+* Introduction to commands
+* * [within Minecraft](https://github.com/SaiintBrisson/command-framework/wiki/Introduction-to-Minecraft-commands)
