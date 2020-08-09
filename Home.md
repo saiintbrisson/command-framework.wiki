@@ -15,3 +15,5 @@ Information tree:
 * * [Shared (bare-metal API)](https://github.com/SaiintBrisson/command-framework/wiki/Setting-up-the-environment#shared)
 * Introduction to commands
 * * [within Minecraft](https://github.com/SaiintBrisson/command-framework/wiki/Introduction-to-Minecraft-commands)
+* Creating your first command
+* * [within Minecraft](https://github.com/SaiintBrisson/command-framework/wiki/Creating-your-first-Minecraft-command)
