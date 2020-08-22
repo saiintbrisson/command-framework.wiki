@@ -33,7 +33,7 @@ repositories {
 
 ```groovy
 dependencies {
-    implementation 'com.github.SaiintBrisson.command-framework:bukkit:-SNAPSHOT'
+    implementation 'com.github.SaiintBrisson.command-framework:bukkit:1.0.0'
 }
 ```
 
@@ -44,7 +44,7 @@ dependencies {
     <dependency>
         <groupId>com.github.SaiintBrisson.command-framework</groupId>
         <artifactId>bukkit</artifactId>
-        <version>-SNAPSHOT</version>
+        <version>1.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -55,7 +55,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation 'com.github.SaiintBrisson.command-framework:bungee:-SNAPSHOT'
+    implementation 'com.github.SaiintBrisson.command-framework:bungee:1.0.0'
 }
 ```
 
@@ -66,7 +66,7 @@ dependencies {
     <dependency>
         <groupId>com.github.SaiintBrisson.command-framework</groupId>
         <artifactId>bungee</artifactId>
-        <version>-SNAPSHOT</version>
+        <version>1.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -77,7 +77,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation 'com.github.SaiintBrisson.command-framework:shared:-SNAPSHOT'
+    implementation 'com.github.SaiintBrisson.command-framework:shared:1.0.0'
 }
 ```
 
@@ -88,7 +88,7 @@ dependencies {
     <dependency>
         <groupId>com.github.SaiintBrisson.command-framework</groupId>
         <artifactId>shared</artifactId>
-        <version>-SNAPSHOT</version>
+        <version>1.0.0</version>
     </dependency>
 </dependencies>
 ```
