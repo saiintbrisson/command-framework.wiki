@@ -16,7 +16,7 @@ repositories {
 }
 ```
 
-I highly recommend using [John Engelman's Shadow gradle plugin](https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow)
+I highly recommend using [John Engelman's Shadow Gradle plugin](https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow)
 
 ### Maven
 
@@ -35,7 +35,7 @@ I highly recommend using [John Engelman's Shadow gradle plugin](https://plugins.
 
 ```groovy
 dependencies {
-    implementation 'com.github.SaiintBrisson.command-framework:bukkit:1.0.0'
+    implementation 'com.github.SaiintBrisson.command-framework:bukkit:1.3.0'
 }
 ```
 
@@ -46,7 +46,7 @@ dependencies {
     <dependency>
         <groupId>com.github.SaiintBrisson.command-framework</groupId>
         <artifactId>bukkit</artifactId>
-        <version>1.0.0</version>
+        <version>1.3.0</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
@@ -58,7 +58,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation 'com.github.SaiintBrisson.command-framework:bungee:1.0.0'
+    implementation 'com.github.SaiintBrisson.command-framework:bungee:1.3.0'
 }
 ```
 
@@ -69,7 +69,7 @@ dependencies {
     <dependency>
         <groupId>com.github.SaiintBrisson.command-framework</groupId>
         <artifactId>bungee</artifactId>
-        <version>1.0.0</version>
+        <version>1.3.0</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
@@ -81,7 +81,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation 'com.github.SaiintBrisson.command-framework:shared:1.0.0'
+    implementation 'com.github.SaiintBrisson.command-framework:shared:1.3.0'
 }
 ```
 
@@ -92,7 +92,7 @@ dependencies {
     <dependency>
         <groupId>com.github.SaiintBrisson.command-framework</groupId>
         <artifactId>shared</artifactId>
-        <version>1.0.0</version>
+        <version>1.3.0</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
